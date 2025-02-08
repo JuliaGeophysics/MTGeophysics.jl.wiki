@@ -1,0 +1,1 @@
+Derivation of 1D magnetotelluric forward modeling 
